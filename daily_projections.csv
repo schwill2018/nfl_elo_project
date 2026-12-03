@@ -1,1 +1,2 @@
 as_of_date,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,model_home_spread
+2026-12-03,13,2026_13_KC_LA,2026-12-03,20:15,KC,LA,11,4,1082.9871793373404,1128.4642071453866,0.3944310135815188,0.6055689864184812,-3.0
