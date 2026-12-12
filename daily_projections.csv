@@ -1,2 +1,1 @@
 as_of_date,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,model_home_spread
-2026-12-10,14,2026_14_MIN_NE,2026-12-10,20:15,MIN,NE,6,12,1110.9558406519661,1058.9961154737584,0.5329936865761631,0.4670063134238369,1.0
