@@ -1,1 +1,2 @@
 as_of_date,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,model_home_spread
+2026-12-24,16,2026_16_HOU_PHI,2026-12-24,20:15,HOU,PHI,16,29,1002.7145834318595,864.759113649464,0.6518538690221986,0.34814613097780145,4.5
