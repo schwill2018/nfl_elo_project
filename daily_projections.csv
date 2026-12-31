@@ -1,1 +1,2 @@
 as_of_date,week,game_id,gameday,gametime,away_team,home_team,away_rank,home_rank,away_elo,home_elo,p_away,p_home,model_home_spread
+2026-12-31,17,2026_17_BAL_CIN,2026-12-31,20:15,BAL,CIN,22,11,940.6778014092487,1059.7023643582784,0.29899296455005786,0.7010070354499421,-6.5
